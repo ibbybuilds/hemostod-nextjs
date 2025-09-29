@@ -20,7 +20,7 @@ export const executiveTeam: TeamMember[] = [
     name: 'Nicoletta Sorvillo',
     role: 'CSO',
     image: '/images/executive-team-pictures/nicoletta-sorvillo.png',
-    linkedin: '#',
+    linkedin: 'https://www.linkedin.com/in/nicoletta-sorvillo-614580b1/',
   },
   {
     id: 'elodie-dahan',
@@ -34,41 +34,48 @@ export const executiveTeam: TeamMember[] = [
     name: 'Chris Wiltshire',
     role: 'CBO',
     image: '/images/executive-team-pictures/chris-wiltsh.png',
-    linkedin: '#',
+    linkedin: 'https://www.linkedin.com/in/chwiltshire/',
   },
 ]
 
 export const academicPartners: TeamMember[] = [
   {
     id: 'olaia-naveiras',
-    name: 'Prof. Olaia Naveiras',
+    name: 'Prof. Olaïa Naveiras',
     role: 'Academic Partner',
     image: '/images/academic-partners/olaia-naveiras.png',
-    linkedin: '#',
+    linkedin: 'http://linkedin.com/in/olaian',
   },
 ]
 
 export const boardOfDirectors: TeamMember[] = [
   {
-    id: 'anton-gueth',
-    name: 'Anton Gueth',
-    role: 'Board member',
-    image: '/images/board-of-directors/anton-gueth.png',
-    linkedin: '#',
-  },
-  {
     id: 'faouzi-board',
     name: 'Faouzi Khechana',
-    role: 'Board member',
+    role: 'CEO',
     image: '/images/board-of-directors/photo-faouzi-team-1.png',
     linkedin: 'http://linkedin.com/in/faouzi-khechana-9642574',
   },
   {
     id: 'laurent-board',
     name: 'Laurent Massuyeau',
-    role: 'Board member',
+    role: 'Executive Chairman',
     image: '/images/board-of-directors/laurentm-1.png',
     linkedin: 'http://linkedin.com/in/laurent-massuyeau-330646',
+  },
+  {
+    id: 'anton-gueth',
+    name: 'Anton Gueth',
+    role: 'Board member',
+    image: '/images/board-of-directors/anton-gueth.png',
+    linkedin: 'http://linkedin.com/in/antongueth',
+  },
+  {
+    id: 'yves-glanzmann-board',
+    name: 'Yves Glanzmann',
+    role: 'Board member',
+    image: '/images/scientific-advisory-board/yves-glansmann.png',
+    linkedin: '#',
   },
 ]
 
@@ -78,7 +85,7 @@ export const scientificAdvisoryBoard: TeamMember[] = [
     name: 'Andrew L. Frelinger, PhD',
     role: 'Scientific Advisor',
     image: '/images/scientific-advisory-board/adrew-l.png',
-    linkedin: '#',
+    linkedin: 'https://www.linkedin.com/in/andrew-l-larry-frelinger-iii-ph-d-6388a250/',
     bio: 'Expertise: Platelet biology',
   },
   {
@@ -86,7 +93,7 @@ export const scientificAdvisoryBoard: TeamMember[] = [
     name: 'Florence Salmon, PhD',
     role: 'Scientific Advisor',
     image: '/images/scientific-advisory-board/florence-salmon.png',
-    linkedin: '#',
+    linkedin: 'https://www.linkedin.com/in/florence-salmon-75427312/',
     bio: 'Expertise: Regulatory, CMC and Pre-clinical developments',
   },
   {
@@ -94,7 +101,7 @@ export const scientificAdvisoryBoard: TeamMember[] = [
     name: 'Terry B. Gernsheimer, MD',
     role: 'Scientific Advisor',
     image: '/images/scientific-advisory-board/teryy-b.png',
-    linkedin: '#',
+    linkedin: 'https://www.linkedin.com/in/terry-gernsheimer-77b14271/',
     bio: 'Expertise: Transfusion medicine and clinical haematology',
   },
   {
@@ -102,16 +109,8 @@ export const scientificAdvisoryBoard: TeamMember[] = [
     name: 'Philippe Renaud, PhD',
     role: 'Scientific Advisor',
     image: '/images/scientific-advisory-board/philippe-renaud.png',
-    linkedin: '#',
+    linkedin: 'https://www.linkedin.com/in/philippe-renaud-b549883/',
     bio: 'Expertise: Microfluidics for biomedical applications',
-  },
-  {
-    id: 'yves-glanzmann',
-    name: 'Yves Glanzmann',
-    role: 'Scientific Advisor',
-    image: '/images/scientific-advisory-board/yves-glansmann.png',
-    linkedin: '#',
-    bio: 'Expertise: Medical advisory',
   },
 ]
 

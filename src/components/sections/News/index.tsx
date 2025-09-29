@@ -32,22 +32,22 @@ export default function News() {
             <Link
               key={article.id}
               href={`/news/${article.slug}`}
-              className="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow p-6 block"
+              className="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow p-6 block h-80 flex flex-col"
             >
-              <div className="space-y-4">
-                <div className="text-sm font-medium text-primary-yellow">
+              <div className="flex flex-col h-full">
+                <div className="text-sm font-medium text-primary-yellow mb-4">
                   {formatDate(article.date)}
                 </div>
                 
-                <h3 className="text-xl font-semibold text-gray-900 leading-tight hover:text-primary-blue transition-colors">
+                <h3 className="text-xl font-semibold text-gray-900 leading-tight hover:text-primary-blue transition-colors mb-4 line-clamp-3">
                   {article.title}
                 </h3>
                 
-                <p className="text-gray-600 leading-relaxed">
+                <p className="text-gray-600 leading-relaxed flex-grow line-clamp-4 mb-4">
                   {article.excerpt}
                 </p>
                 
-                <div className="flex items-center text-primary-blue font-medium">
+                <div className="flex items-center text-primary-blue font-medium mt-auto">
                   <span>Read more</span>
                   <svg className="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
