@@ -10,14 +10,12 @@ const config: Config = {
     extend: {
       colors: {
         // HemostOD brand colors from the WordPress site
-        primary: {
-          blue: '#056180',
-          yellow: '#F5BD17',
-        },
-        gray: {
-          text: '#737475',
-          light: '#B7BCC1',
-        }
+        'primary-blue': '#056180',
+        'primary-yellow': '#F5BD17',
+        'text-gray': '#737475',
+        'text-light': '#B7BCC1',
+        // Keep default Tailwind colors
+        ...require('tailwindcss/colors'),
       },
       fontFamily: {
         'fira': ['Fira Sans', 'sans-serif'],
