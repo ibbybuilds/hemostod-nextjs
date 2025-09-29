@@ -73,7 +73,7 @@ export default function Technology() {
                 </div>
                 
                 {/* Step Description */}
-                <p className="text-sm text-gray-700 leading-relaxed">
+                <p className="text-base text-gray-700 leading-relaxed">
                   {step.title}
                 </p>
               </div>
