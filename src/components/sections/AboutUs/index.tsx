@@ -29,7 +29,7 @@ export default function AboutUs() {
   ]
 
   return (
-    <section className="bg-white py-16 lg:py-24">
+    <section id="about" className="bg-white py-16 lg:py-24">
       <div className="container mx-auto px-4">
         {/* Header */}
         <div className="text-center mb-16">

@@ -1,6 +1,6 @@
 export default function Careers() {
   return (
-    <section className="bg-white py-16 lg:py-24">
+    <section id="careers" className="bg-white py-16 lg:py-24">
       <div className="container mx-auto px-4">
         <div className="max-w-4xl mx-auto text-center space-y-8">
           {/* Header */}

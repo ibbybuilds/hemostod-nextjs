@@ -8,7 +8,7 @@ export default function Team() {
   const categories = Object.keys(teamCategories)
 
   return (
-    <section className="bg-gradient-to-r from-primary-blue to-blue-700 text-white py-16 lg:py-24">
+    <section id="team" className="bg-gradient-to-r from-primary-blue to-blue-700 text-white py-16 lg:py-24">
       <div className="container mx-auto px-4">
         {/* Header */}
         <div className="text-center mb-12">

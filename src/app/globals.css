@@ -11,6 +11,10 @@
   --text-light: #B7BCC1;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 * {
   box-sizing: border-box;
   padding: 0;

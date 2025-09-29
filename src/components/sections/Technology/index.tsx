@@ -29,7 +29,7 @@ export default function Technology() {
   ]
 
   return (
-    <section className="bg-light-blue py-16 lg:py-24">
+    <section id="technology" className="bg-light-blue py-16 lg:py-24">
       <div className="container mx-auto px-4">
         {/* Header */}
         <div className="max-w-4xl mx-auto text-center mb-16">

@@ -2,7 +2,7 @@ import Image from 'next/image'
 
 export default function Hero() {
   return (
-    <section className="bg-gradient-to-r from-primary-blue to-blue-700 text-white">
+    <section id="home" className="bg-gradient-to-r from-primary-blue to-blue-700 text-white">
       <div className="container mx-auto px-4 py-16 lg:py-24">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           {/* Content */}
