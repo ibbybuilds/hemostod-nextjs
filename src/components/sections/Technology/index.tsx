@@ -61,55 +61,35 @@ export default function Technology() {
           </div>
         </div>
 
-        {/* Technology Process Image */}
-        <div className="max-w-4xl mx-auto mb-16">
-          <div className="relative h-64 lg:h-80 rounded-lg overflow-hidden">
-            <Image
-              src="/images/section-images/technology-steps-image.png"
-              alt="HemostOD Technology Process - 4 Steps"
-              fill
-              className="object-contain"
-            />
-          </div>
-        </div>
-
-        {/* Process Steps */}
+        {/* Technology Process Visual */}
         <div className="max-w-6xl mx-auto">
-          {/* Step Numbers and Arrows */}
-          <div className="flex items-center justify-center mb-8">
-            <div className="flex items-center space-x-4 lg:space-x-8">
-              {processSteps.map((step, index) => (
-                <div key={step.id} className="flex items-center">
-                  <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center text-primary-blue font-bold text-lg shadow-md">
-                    {step.id}
-                  </div>
-                  {index < processSteps.length - 1 && (
-                    <div className="hidden lg:block ml-4 lg:ml-8">
-                      <svg className="w-8 h-6 text-primary-blue" fill="currentColor" viewBox="0 0 20 20">
-                        <path fillRule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clipRule="evenodd" />
-                      </svg>
-                    </div>
-                  )}
-                </div>
-              ))}
+          {/* Visual Process Diagram */}
+          <div className="mb-16">
+            <div className="relative h-64 lg:h-80 mb-12">
+              <Image
+                src="/images/section-images/technology-steps-image.png"
+                alt="HemostOD Technology Process - 4 Steps"
+                fill
+                className="object-contain"
+              />
             </div>
           </div>
 
-          {/* Step Descriptions */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
-            {processSteps.map((step) => (
-              <div key={step.id} className="text-center">
-                <p className="text-sm text-gray-700 leading-relaxed mb-4">
-                  {step.title}
-                </p>
-              </div>
-            ))}
-          </div>
-
-          {/* Visual Process Icons */}
+          {/* Step Numbers and Descriptions */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {processSteps.map((step) => (
               <div key={step.id} className="text-center">
+                {/* Step Number */}
+                <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center text-primary-blue font-bold text-xl shadow-md mx-auto mb-6">
+                  {step.id}
+                </div>
+                
+                {/* Step Description */}
+                <p className="text-sm text-gray-700 leading-relaxed mb-6">
+                  {step.title}
+                </p>
+
+                {/* Visual Icon and Label */}
                 <div className="w-20 h-20 bg-primary-yellow rounded-full flex items-center justify-center text-3xl mx-auto mb-4">
                   {step.icon}
                 </div>
