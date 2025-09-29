@@ -73,7 +73,7 @@ export default function Technology() {
                 </div>
                 
                 {/* Step Description */}
-                <p className="text-base text-gray-700 leading-relaxed px-2">
+                <p className="text-lg text-gray-700 leading-relaxed px-2">
                   {step.title}
                 </p>
               </div>
@@ -81,7 +81,7 @@ export default function Technology() {
           </div>
 
           {/* Visual Process Diagram - The image contains all the visual elements */}
-          <div className="relative h-64 lg:h-80">
+          <div className="lg:ml-24 relative h-64 lg:h-80">
             <Image
               src="/images/section-images/technology-steps-image.png"
               alt="HemostOD Technology Process - 4 Steps Visual Diagram"
