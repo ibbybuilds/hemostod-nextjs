@@ -1,3 +1,5 @@
+import Image from 'next/image'
+
 export default function Footer() {
   return (
     <footer className="bg-white py-12 border-t border-gray-200">
@@ -29,8 +31,13 @@ export default function Footer() {
 
           {/* Logo */}
           <div className="flex items-center space-x-4">
-            <div className="w-12 h-12 bg-primary-blue rounded-full flex items-center justify-center text-white font-bold">
-              H
+            <div className="relative w-12 h-12">
+              <Image
+                src="/images/logos/logo-symbol-only.png"
+                alt="HemostOD Symbol"
+                fill
+                className="object-contain"
+              />
             </div>
           </div>
         </div>

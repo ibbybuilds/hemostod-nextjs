@@ -12,6 +12,11 @@ export const metadata: Metadata = {
   description: 'HemostOD develops next-generation diagnostics using single-cell analysis and manufactures universal platelets for medical applications.',
   keywords: 'platelets, biotech, medical technology, diagnostics, HemostOD',
   authors: [{ name: 'HemostOD' }],
+  icons: {
+    icon: '/favicon.png',
+    shortcut: '/favicon.png',
+    apple: '/favicon.png',
+  },
   openGraph: {
     title: 'HemostOD - Engineering Platelets to Save Lives',
     description: 'Developing universal platelets and next-generation diagnostics',
