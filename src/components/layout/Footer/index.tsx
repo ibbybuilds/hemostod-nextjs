@@ -14,8 +14,19 @@ export default function Footer() {
             <p>Switzerland</p>
           </div>
 
-          {/* Social Media */}
-          <div className="flex items-center space-x-4">
+          {/* Logo and Social Media */}
+          <div className="flex flex-col items-center space-y-4">
+            {/* Logo */}
+            <div className="relative w-20 h-20">
+              <Image
+                src="/images/logos/logo-symbol-only.png"
+                alt="HemostOD Symbol"
+                fill
+                className="object-contain"
+              />
+            </div>
+            
+            {/* LinkedIn Follow Button */}
             <a
               href="https://www.linkedin.com/company/hemostod"
               target="_blank"
@@ -27,18 +38,6 @@ export default function Footer() {
               </svg>
               <span>Follow</span>
             </a>
-          </div>
-
-          {/* Logo */}
-          <div className="flex items-center space-x-4">
-            <div className="relative w-12 h-12">
-              <Image
-                src="/images/logos/logo-symbol-only.png"
-                alt="HemostOD Symbol"
-                fill
-                className="object-contain"
-              />
-            </div>
           </div>
         </div>
 
