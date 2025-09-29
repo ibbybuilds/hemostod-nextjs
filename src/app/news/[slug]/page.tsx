@@ -61,7 +61,7 @@ export default function NewsArticlePage({ params }: NewsArticlePageProps) {
             {/* Breadcrumb */}
             <nav className="mb-8">
               <Link
-                href="/news"
+                href="/#news"
                 className="inline-flex items-center text-primary-blue hover:text-primary-yellow transition-colors"
               >
                 <svg className="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -97,7 +97,7 @@ export default function NewsArticlePage({ params }: NewsArticlePageProps) {
             <footer className="mt-16 pt-8 border-t border-gray-200">
               <div className="flex flex-col sm:flex-row justify-between items-center space-y-4 sm:space-y-0">
                 <Link
-                  href="/news"
+                  href="/#news"
                   className="inline-flex items-center px-6 py-3 bg-primary-blue text-white font-medium rounded-full hover:bg-opacity-90 transition-all"
                 >
                   <svg className="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
