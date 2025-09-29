@@ -63,20 +63,8 @@ export default function Technology() {
 
         {/* Technology Process Visual */}
         <div className="max-w-6xl mx-auto">
-          {/* Visual Process Diagram */}
-          <div className="mb-16">
-            <div className="relative h-64 lg:h-80 mb-12">
-              <Image
-                src="/images/section-images/technology-steps-image.png"
-                alt="HemostOD Technology Process - 4 Steps"
-                fill
-                className="object-contain"
-              />
-            </div>
-          </div>
-
-          {/* Step Numbers and Descriptions */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          {/* Step Numbers and Descriptions - Above the image */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
             {processSteps.map((step) => (
               <div key={step.id} className="text-center">
                 {/* Step Number */}
@@ -85,19 +73,21 @@ export default function Technology() {
                 </div>
                 
                 {/* Step Description */}
-                <p className="text-sm text-gray-700 leading-relaxed mb-6">
+                <p className="text-sm text-gray-700 leading-relaxed">
                   {step.title}
-                </p>
-
-                {/* Visual Icon and Label */}
-                <div className="w-20 h-20 bg-primary-yellow rounded-full flex items-center justify-center text-3xl mx-auto mb-4">
-                  {step.icon}
-                </div>
-                <p className="text-sm font-medium text-gray-800">
-                  {step.description}
                 </p>
               </div>
             ))}
+          </div>
+
+          {/* Visual Process Diagram - The image contains all the visual elements */}
+          <div className="relative h-64 lg:h-80">
+            <Image
+              src="/images/section-images/technology-steps-image.png"
+              alt="HemostOD Technology Process - 4 Steps Visual Diagram"
+              fill
+              className="object-contain"
+            />
           </div>
         </div>
       </div>
