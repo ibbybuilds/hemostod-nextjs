@@ -16,15 +16,13 @@ export default function Hero() {
             </h1>
           </div>
 
-          {/* Hero Image */}
-          <div className="relative h-96 lg:h-[500px]">
-            <Image
-              src="/images/technology/hemstoodman-min.png"
-              alt="Laboratory equipment with platelets"
-              fill
-              className="object-contain"
-              priority
-            />
+          {/* Hero Image Placeholder */}
+          <div className="relative h-96 lg:h-[500px] bg-gradient-to-br from-primary-yellow/20 to-primary-yellow/40 rounded-lg flex items-center justify-center">
+            <div className="text-center text-primary-blue">
+              <div className="text-6xl mb-4">🧪</div>
+              <p className="text-lg font-medium">Laboratory Equipment</p>
+              <p className="text-sm opacity-70">Image placeholder</p>
+            </div>
           </div>
         </div>
       </div>
