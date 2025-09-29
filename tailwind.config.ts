@@ -19,7 +19,8 @@ const config: Config = {
         ...require('tailwindcss/colors'),
       },
       fontFamily: {
-        'fira': ['Fira Sans', 'sans-serif'],
+        'poppins': ['Poppins', 'sans-serif'],
+        'sans': ['Poppins', 'sans-serif'],
       },
       animation: {
         'fade-in': 'fadeIn 0.5s ease-in-out',
