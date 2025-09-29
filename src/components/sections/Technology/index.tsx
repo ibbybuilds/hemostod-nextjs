@@ -64,16 +64,16 @@ export default function Technology() {
         {/* Technology Process Visual */}
         <div className="max-w-6xl mx-auto">
           {/* Step Numbers and Descriptions - Above the image */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+          <div className="flex justify-between items-start mb-12 px-8">
             {processSteps.map((step) => (
-              <div key={step.id} className="text-center">
+              <div key={step.id} className="text-center flex-1 max-w-xs">
                 {/* Step Number */}
                 <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center text-primary-blue font-bold text-xl shadow-md mx-auto mb-6">
                   {step.id}
                 </div>
                 
                 {/* Step Description */}
-                <p className="text-base text-gray-700 leading-relaxed">
+                <p className="text-base text-gray-700 leading-relaxed px-2">
                   {step.title}
                 </p>
               </div>
