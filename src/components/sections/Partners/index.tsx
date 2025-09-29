@@ -1,31 +1,43 @@
 'use client'
 
 import { useState, useEffect } from 'react'
-import { getPartnerSlides } from '@/data/partners'
+import Image from 'next/image'
+import { getPartnerSlides, partners as allPartners } from '@/data/partners'
 
 export default function Partners() {
   const [currentSlide, setCurrentSlide] = useState(0)
-  const partnerSlides = getPartnerSlides()
+  const [isMobile, setIsMobile] = useState(false)
+
+  // Decide how many logos per slide based on screen width
+  useEffect(() => {
+    const media = window.matchMedia('(max-width: 767px)')
+    const update = () => setIsMobile(media.matches)
+    update()
+    media.addEventListener('change', update)
+    return () => media.removeEventListener('change', update)
+  }, [])
+
+  const slides = isMobile ? allPartners.map((p) => [p]) : getPartnerSlides()
 
   // Auto-advance carousel
   useEffect(() => {
     const timer = setInterval(() => {
-      setCurrentSlide((prev) => (prev + 1) % partnerSlides.length)
+      setCurrentSlide((prev) => (prev + 1) % slides.length)
     }, 5000)
 
     return () => clearInterval(timer)
-  }, [partnerSlides.length])
+  }, [slides.length, currentSlide]) // Reset timer when currentSlide changes
 
   const goToSlide = (index: number) => {
     setCurrentSlide(index)
   }
 
   const nextSlide = () => {
-    setCurrentSlide((prev) => (prev + 1) % partnerSlides.length)
+    setCurrentSlide((prev) => (prev + 1) % slides.length)
   }
 
   const prevSlide = () => {
-    setCurrentSlide((prev) => (prev - 1 + partnerSlides.length) % partnerSlides.length)
+    setCurrentSlide((prev) => (prev - 1 + slides.length) % slides.length)
   }
 
   return (
@@ -43,18 +55,18 @@ export default function Partners() {
           {/* Navigation Arrows */}
           <button
             onClick={prevSlide}
-            className="absolute left-4 top-1/2 transform -translate-y-1/2 w-12 h-12 bg-primary-yellow rounded-full flex items-center justify-center text-white hover:bg-opacity-90 transition-all z-10"
+            className="absolute left-2 md:-left-16 top-1/2 transform -translate-y-1/2 w-7 h-7 md:w-8 md:h-8 bg-primary-yellow rounded-full flex items-center justify-center text-white hover:bg-opacity-90 transition-all z-20"
           >
-            <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <svg className="w-3.5 h-3.5 md:w-4 md:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
             </svg>
           </button>
 
           <button
             onClick={nextSlide}
-            className="absolute right-4 top-1/2 transform -translate-y-1/2 w-12 h-12 bg-primary-yellow rounded-full flex items-center justify-center text-white hover:bg-opacity-90 transition-all z-10"
+            className="absolute right-2 md:-right-16 top-1/2 transform -translate-y-1/2 w-7 h-7 md:w-8 md:h-8 bg-primary-yellow rounded-full flex items-center justify-center text-white hover:bg-opacity-90 transition-all z-20"
           >
-            <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <svg className="w-3.5 h-3.5 md:w-4 md:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
             </svg>
           </button>
@@ -65,16 +77,19 @@ export default function Partners() {
               className="flex transition-transform duration-500 ease-in-out"
               style={{ transform: `translateX(-${currentSlide * 100}%)` }}
             >
-              {partnerSlides.map((slide, slideIndex) => (
+              {slides.map((slide, slideIndex) => (
                 <div key={slideIndex} className="w-full flex-shrink-0">
-                  <div className="grid grid-cols-1 md:grid-cols-3 gap-8 p-8">
+                  <div className="flex items-center justify-center gap-12 lg:gap-16 p-8">
                     {slide.map((partner) => (
-                      <div key={partner.name} className="flex items-center justify-center p-6 bg-white rounded-lg shadow-sm">
-                        <div className="text-center">
-                          <div className="w-32 h-20 bg-gray-200 rounded flex items-center justify-center mb-2">
-                            <span className="text-xs text-gray-500">Logo</span>
-                          </div>
-                          <p className="text-sm font-medium text-gray-700">{partner.name}</p>
+                      <div key={partner.name} className="flex items-center justify-center">
+                        <div className="relative w-40 h-24 md:w-60 md:h-32 grayscale hover:grayscale-0 transition-all duration-300">
+                          <Image
+                            src={partner.logo}
+                            alt={partner.name}
+                            fill
+                            className="object-contain"
+                            sizes="(max-width: 767px) 160px, 240px"
+                          />
                         </div>
                       </div>
                     ))}
@@ -86,7 +101,7 @@ export default function Partners() {
 
           {/* Dots Indicator */}
           <div className="flex justify-center space-x-2 mt-8">
-            {partnerSlides.map((_, index) => (
+            {slides.map((_, index) => (
               <button
                 key={index}
                 onClick={() => goToSlide(index)}

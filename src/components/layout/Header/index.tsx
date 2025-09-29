@@ -11,9 +11,11 @@ export default function Header() {
           <Logo />
 
           {/* Navigation */}
-          <div className="flex items-center space-x-8">
+          <div className="flex items-center space-x-4 lg:space-x-8">
             <Navigation />
-            <SocialLinks />
+            <div className="hidden md:block">
+              <SocialLinks />
+            </div>
           </div>
         </div>
       </div>

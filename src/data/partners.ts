@@ -3,53 +3,48 @@ import { Partner } from '@/types'
 export const partners: Partner[] = [
   {
     name: 'Swiss Biotech Center',
-    logo: '/images/partners/sbc-swiss-biotech.png',
+    logo: '/images/our-partners/sbc.png',
     url: 'https://www.swissbiotech.org/'
   },
   {
-    name: 'Swiss Confederation - Innosuisse',
-    logo: '/images/partners/swiss-confederation-innosuisse.png',
+    name: 'Swiss Confederation',
+    logo: '/images/our-partners/swiss-confederation.png',
     url: 'https://www.innosuisse.ch/'
   },
   {
     name: 'FIT - Fondation pour l\'innovation Technologique',
-    logo: '/images/partners/fit-fondation-innovation.png',
+    logo: '/images/our-partners/fit.png',
     url: 'https://www.fondation-fit.ch/'
   },
   {
     name: 'Venture Kick',
-    logo: '/images/partners/venture-kick.png',
+    logo: '/images/our-partners/venture-kick.png',
     url: 'https://www.venturekick.ch/'
   },
   {
     name: 'Centre hospitalier universitaire vaudois (CHUV)',
-    logo: '/images/partners/chuv-centre-hospitalier.png',
+    logo: '/images/our-partners/chuv.png',
     url: 'https://www.chuv.ch/'
   },
   {
-    name: 'EPFL Innovation Park',
-    logo: '/images/partners/epfl-innovation-park.png',
-    url: 'https://www.epfl.ch/innovation/'
+    name: 'EPFL',
+    logo: '/images/our-partners/epfl.png',
+    url: 'https://www.epfl.ch/'
   },
   {
-    name: 'Switzerland Innovation',
-    logo: '/images/partners/switzerland-innovation.png',
-    url: 'https://www.switzerland-innovation.com/'
+    name: 'Canton de Vaud',
+    logo: '/images/our-partners/vaud.png',
+    url: 'https://www.vd.ch/'
   },
   {
     name: 'UNIL - Université de Lausanne',
-    logo: '/images/partners/unil-universite-lausanne.png',
+    logo: '/images/our-partners/unil.png',
     url: 'https://www.unil.ch/'
   },
   {
     name: 'EIT Health',
-    logo: '/images/partners/eit-health-european-union.png',
+    logo: '/images/our-partners/eit-health.png',
     url: 'https://eithealth.eu/'
-  },
-  {
-    name: 'SPEI - Service de la promotion de l\'économie et de l\'innovation',
-    logo: '/images/partners/spei-promotion-economie.png',
-    url: 'https://www.vd.ch/themes/economie/'
   }
 ]
 
