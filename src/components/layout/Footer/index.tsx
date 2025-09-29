@@ -23,6 +23,7 @@ export default function Footer() {
                 alt="HemostOD Symbol"
                 fill
                 className="object-contain"
+                sizes="48px"
               />
             </div>
             

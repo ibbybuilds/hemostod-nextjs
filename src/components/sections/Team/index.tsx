@@ -1,6 +1,7 @@
 'use client'
 
 import { useState } from 'react'
+import Image from 'next/image'
 import { teamCategories } from '@/data/team'
 
 export default function Team() {
@@ -38,9 +39,15 @@ export default function Team() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
           {teamCategories[activeCategory as keyof typeof teamCategories]?.map((member) => (
             <div key={member.id} className="text-center">
-              {/* Profile Image Placeholder */}
-              <div className="w-32 h-32 bg-gray-300 rounded-lg mx-auto mb-4 flex items-center justify-center text-4xl text-gray-600">
-                👤
+              {/* Profile Image */}
+              <div className="relative w-32 h-32 mx-auto mb-4">
+                <Image
+                  src={member.image}
+                  alt={`${member.name} - ${member.role}`}
+                  fill
+                  className="object-cover rounded-lg"
+                  sizes="128px"
+                />
               </div>
 
               {/* Member Info */}

@@ -10,6 +10,7 @@ export default function Logo() {
           alt="HemostOD - Platelets On Demand"
           fill
           className="object-contain object-left"
+          sizes="192px"
           priority
         />
       </div>

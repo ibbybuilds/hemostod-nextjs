@@ -20,6 +20,7 @@ export default function Partnering() {
               alt="HemostOD Partnering Opportunities - Scientific Research"
               fill
               className="object-cover"
+              sizes="(max-width: 768px) 100vw, 50vw"
             />
           </div>
 

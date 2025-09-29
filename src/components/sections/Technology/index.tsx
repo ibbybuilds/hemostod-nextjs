@@ -87,6 +87,7 @@ export default function Technology() {
               alt="HemostOD Technology Process - 4 Steps Visual Diagram"
               fill
               className="object-contain"
+              sizes="(max-width: 768px) 100vw, 1024px"
             />
           </div>
         </div>
