@@ -1,3 +1,5 @@
+import Image from 'next/image'
+
 export default function Technology() {
   const processSteps = [
     {
@@ -56,6 +58,18 @@ export default function Technology() {
             <p className="font-semibold">
               Our <strong>IP-protected platform</strong> includes:
             </p>
+          </div>
+        </div>
+
+        {/* Technology Process Image */}
+        <div className="max-w-4xl mx-auto mb-16">
+          <div className="relative h-64 lg:h-80 rounded-lg overflow-hidden">
+            <Image
+              src="/images/section-images/technology-steps-image.png"
+              alt="HemostOD Technology Process - 4 Steps"
+              fill
+              className="object-contain"
+            />
           </div>
         </div>
 

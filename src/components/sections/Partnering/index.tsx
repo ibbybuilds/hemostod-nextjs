@@ -1,3 +1,5 @@
+import Image from 'next/image'
+
 export default function Partnering() {
   const targetAreas = [
     'Thrombocytopenia',
@@ -11,13 +13,14 @@ export default function Partnering() {
     <section className="bg-light-blue py-16 lg:py-24">
       <div className="container mx-auto px-4">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-          {/* Scientific Image Placeholder */}
-          <div className="relative h-96 lg:h-[500px] bg-gradient-to-br from-gray-200 to-gray-300 rounded-lg flex items-center justify-center">
-            <div className="text-center text-gray-600">
-              <div className="text-6xl mb-4">🔬</div>
-              <p className="text-lg font-medium">Scientific Microscopy</p>
-              <p className="text-sm opacity-70">Platelet image placeholder</p>
-            </div>
+          {/* Scientific Image */}
+          <div className="relative h-96 lg:h-[500px] rounded-lg overflow-hidden">
+            <Image
+              src="/images/section-images/partnering-oppurtunities-image.png"
+              alt="HemostOD Partnering Opportunities - Scientific Research"
+              fill
+              className="object-cover"
+            />
           </div>
 
           {/* Content */}
